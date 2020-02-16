@@ -22,6 +22,7 @@ Analizar, Diseñar y Construir programas a partir de objetos (identificar, carac
 Conceptos:  #Aplicarlo en Java.
 +Abstracción: Representación, inexacta de la realidad (capacidad humana) que omite detalles para enfocarse en lo importante.
 Conceptos de los Objetos:
+
 1)Encapsulamiento: Propiedad de esconder información (public,private,protected), para simplificar y proteger datos.
 
 2) Clases: Un “Molde” que define los atributos y el comportamiento que tendrá el objeto, no define por sí mismo al tipo de objeto.
