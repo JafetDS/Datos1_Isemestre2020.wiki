@@ -10,8 +10,11 @@ Paradigma: Forma de ver y analizar las cosas, forma en la que el lenguaje ve al 
 
 # Tipos de Paradigmas en Programación:
 -Objeto: Programar con el concepto de “objeto”. Ej: Java, C++, C#, Smalltalk.
+
 -Lógico: Proposiciones y leyes lógicas, matemáticas. Ej: Prolog.
+
 -Imperativos: Estructuras de datos. Ej: C, C++, PHP.
+
 -Funcional: Funciones. Ej: Scheme, lisp, F#.
 
 __________________________________________________________________________________________________________
