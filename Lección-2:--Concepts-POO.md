@@ -25,7 +25,7 @@ Conceptos de los Objetos:
 
 1)Encapsulamiento: Propiedad de esconder información (public,private,protected), para simplificar y proteger datos.
 
-2) Clases: Un “Molde” que define los atributos y el comportamiento que tendrá el objeto, no define por sí mismo al tipo de objeto.
+2)Clases: Un “Molde” que define los atributos y el comportamiento que tendrá el objeto, no define por sí mismo al tipo de objeto.
 
 3)Atributos: Espacios en memoria que funciona como variable que pertenece a la clase.
 
