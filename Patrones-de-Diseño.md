@@ -35,5 +35,15 @@ los objetos y métodos (No se ve el proceso de ejecución). |Nombre|Atributos|M�
 (Asociación _________),(Dependencia: ------------->),
 (Generalización(herencia) ___________►),(Realización(sobreescritura)-----------------►),(Uso---<>---->).
 
+Asociación:
+
+Composición:Dependencia total. Si el padre deja de existir el hijo también.
+Agregación: Dependencia Parcial. Si el padre se destruye ellos pueden seguir existiendo.
+
+Generalización: Relación “Herencia”.
+
+Realización: Terea.
+
+“(Herramientas de diagrama de clases , forward inginer,reverse engineer, Microsoft visub,Lucid Chart, IBM Rational Sofware Arquitect,DIA)”
 
 
