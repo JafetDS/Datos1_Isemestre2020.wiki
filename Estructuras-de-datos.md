@@ -3,6 +3,8 @@ Actividad: charada
 
 “ADTs: Tipo de dato abstracto (objeto) que posee tipos de operaciones, es una abstracción matemática.ejem: Listas,colas,pilas,grafos”
 
+Se implementa atravez de una clase que me da las características necesarias.
+
 # Estructuras de datos lineales: (clase encapsulada con funciones).
 -Arreglos: No se pueden ampliar.(no existe un keywork)
 código: int [] a.
