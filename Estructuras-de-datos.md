@@ -1,7 +1,7 @@
 Fecha 11/3/2020
 Actividad: charada
 
-“ADT: Tipo de dato abstracto (objeto) que posee tipos de operaciones, es una abstracción matemática.ejem: Int,Boolean,Double”
+“ADTs: Tipo de dato abstracto (objeto) que posee tipos de operaciones, es una abstracción matemática.ejem: Listas,colas,pilas,grafos”
 
 # Estructuras de datos lineales: (clase encapsulada con funciones).
 -Arreglos: No se pueden ampliar.(no existe un keywork)
