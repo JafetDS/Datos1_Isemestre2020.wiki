@@ -15,7 +15,10 @@ código: int[][] a=new int[1][2].
 
 ## Característica:
 -Estructuras de datos dinámica (tamaño no definido).
+
 -Guarda espacio de su lugar y referencia al siguiente nodo.
+
 -El último nodo apunta a ”null”.
+
 -Si no hay un espacio de memoria al cual no estoy referenciando, el nodo es borrado (en Java).
 
