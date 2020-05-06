@@ -45,6 +45,8 @@ Generalización: Relación “Herencia”.
 Realización: Terea.
 
 “(Herramientas de diagrama de clases , forward inginer,reverse engineer, Microsoft visub,Lucid Chart, IBM Rational Sofware Arquitect,DIA)”
+
+Multiplicidad: 1..*
 ________________________________________________________________________________________________________
 #PATRONES DE DISEÑO
 
