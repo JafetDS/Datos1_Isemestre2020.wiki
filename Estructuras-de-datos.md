@@ -27,7 +27,7 @@ Se implementa atravez de una clase que me da las características necesarias.
 
 -código: int[][] a=new int[1][2].
 
-#Lista enlazada:
+# Lista enlazada:
 -Conjunto de elementos(objetos) que forman un grupo de nodos que no se encuentran secuencial mente en memoria.
 
 Reingreso:
@@ -49,11 +49,9 @@ Reingreso:
 
 
 # Pila,stack 
--Estructura en la cual solo puedo acceder al ùltimo elemento agregado.(Last in-First out).
-
--Lo utilizan los procesadores y compiladores(para interpretar el flujo de instrucciones).
-
--Operaciones: Pop(),push(n),peek().
+- Estructura en la cual solo puedo acceder al ùltimo elemento agregado.(Last in-First out).
+- Lo utilizan los procesadores y compiladores(para interpretar el flujo de instrucciones).
+- Operaciones: Pop(),push(n),peek().
 
 # Cola,Queues:
 - Solo se puede acceder al primer elemento agregado.(First in-First Out).Colas de impresión.
