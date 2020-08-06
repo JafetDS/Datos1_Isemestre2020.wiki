@@ -17,14 +17,18 @@ Se implementa atravez de una clase que me da las características necesarias.
 
 -Si no hay un espacio de memoria al cual no estoy referenciando, el nodo es borrado (en Java).
 
-# Arreglos: No se pueden ampliar.(no existe un keywork)
-código: int [] a.
+# Arreglos
+- No se pueden ampliar.(no existe un keywork).
 
--Matriz: Arreglo de arreglos.
-código: int[][] a=new int[1][2].
+-código: int [] a.
+
+# Matriz
+- Arreglo de arreglos.
+
+-código: int[][] a=new int[1][2].
 
 #Lista enlazada:
- Conjunto de elementos(objetos) que forman un grupo de nodos que no se encuentran secuencialmente en memoria.
+-Conjunto de elementos(objetos) que forman un grupo de nodos que no se encuentran secuencial mente en memoria.
 
 Reingreso:
 
@@ -45,7 +49,8 @@ Reingreso:
 -Lo utilizan los procesadores y compiladores(para interpretar el flujo de instrucciones).
 -Operaciones: Pop(),push(n),peek().
 
-#Cola,Queues: Solo se puede acceder al primer elemento agregado.(First in-First Out).Colas de impresión.
+# Cola,Queues:
+- Solo se puede acceder al primer elemento agregado.(First in-First Out).Colas de impresión.
 Operaciones: Dequeue(),Enqueue(),Peek(). 
 
 
