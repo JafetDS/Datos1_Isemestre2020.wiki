@@ -1,3 +1,5 @@
+Actividades: Preguntas del profe sobre los arboles.  Ejemplificar zig-zag,zig-zig,zag-zag,
+
 # **Arboles**
 
 Un árbol es una estructura de datos usada en programación, combina las ventajas de los arreglos ordenados y la lista enlazada. (se manipula rápido y se busca rápido).[son una especialización de lo grafos] características: Son pequeños arriba y van aumentando su tamaño.
