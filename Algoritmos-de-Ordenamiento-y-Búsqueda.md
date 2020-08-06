@@ -2,7 +2,8 @@ Actividad: Ver vídeos de  Youtube (bailarines) y explicar los algoritmos.
 
 
 ## Algoritmo
-		Secuencia de pasos para resolver un problema: Finito,Estructurado,Con entradas y salidas,No ambiguo,Solución.
+
+Secuencia de pasos para resolver un problema: Finito,Estructurado,Con entradas y salidas,No ambiguo,Solución.
 
 - Elementos que afectan: Tamaño de hardware, Sistema operativo y Compilador, Tamaño del dato.
 
@@ -56,11 +57,11 @@ Complejidad  Olog(n) se posicione en la mitad de la lista evalúa si el elemento
  formula: (low+(number-array[low])*(high-low))/(array[high]-array[low]);
 
 ## Hash
-        - (estructura con una función matemática para mapear un conjunto grande de datos en un conjunto más pequeño utilizando un conjunto de llaves )
-	- Función identidad
-	- Modular Arithmetic: Llave mod num primo
-	- Mid-SquareMetod: llave^2 (tomamos cierto número de la elevación)
-	- Truncation: Selecciona ciertos números de la llave:
-	- Folding:Divide la llave en partes y aplica diferentes operaciones aritméticas
+- (estructura con una función matemática para mapear un conjunto grande de datos en un conjunto más pequeño utilizando un conjunto de llaves )
+- Función identidad
+- Modular Arithmetic: Llave mod num primo
+- Mid-SquareMetod: llave^2 (tomamos cierto número de la elevación)
+- Truncation: Selecciona ciertos números de la llave:
+- Folding:Divide la llave en partes y aplica diferentes operaciones aritméticas
 * Problema de hash= Colisiones.
 
