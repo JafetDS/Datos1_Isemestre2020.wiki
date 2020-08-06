@@ -9,42 +9,33 @@ Se implementa atravez de una clase que me da las características necesarias.
 
 
 ## Característica:
--Estructuras de datos dinámica (tamaño no definido).
-
--Guarda espacio de su lugar y referencia al siguiente nodo.
-
--El último nodo apunta a ”null”.
-
--Si no hay un espacio de memoria al cual no estoy referenciando, el nodo es borrado (en Java).
+- Estructuras de datos dinámica (tamaño no definido).
+- Guarda espacio de su lugar y referencia al siguiente nodo.
+- El último nodo apunta a ”null”.
+- Si no hay un espacio de memoria al cual no estoy referenciando, el nodo es borrado (en Java).
 
 # Arreglos
-- No se pueden ampliar.(no existe un keywork).
-
--código: int [] a.
+-  No se pueden ampliar.(no existe un keywork).
+- código: int [] a.
 
 # Matriz
 - Arreglo de arreglos.
-
--código: int[][] a=new int[1][2].
+- código: int[][] a=new int[1][2].
 
 # Lista enlazada:
--Conjunto de elementos(objetos) que forman un grupo de nodos que no se encuentran secuencial mente en memoria.
+- Conjunto de elementos(objetos) que forman un grupo de nodos que no se encuentran secuencial mente en memoria.
 
 Reingreso:
 
 # Lista doblemente enlazada. 
--Se puede recorrer de adelante para atrás.
-
--Todos los nodos apuntan al siguiente y al anterior.
-
--El último nodo apunta al anterior.
+- Se puede recorrer de adelante para atrás.
+- Todos los nodos apuntan al siguiente y al anterior.
+- El último nodo apunta al anterior.
 
 # Lista Circular. 
--Aplicaciones donde necesitas acceder al inicio y al final.
-
--El último nodo se referencia al primero.
-
--Se hace un puntero al último nodo.
+- Aplicaciones donde necesitas acceder al inicio y al final.
+- El último nodo se referencia al primero.
+- Se hace un puntero al último nodo.
 
 
 
@@ -55,7 +46,6 @@ Reingreso:
 
 # Cola,Queues:
 - Solo se puede acceder al primer elemento agregado.(First in-First Out).Colas de impresión.
-
-Operaciones: Dequeue(),Enqueue(),Peek(). 
+- Operaciones: Dequeue(),Enqueue(),Peek(). 
 
 
