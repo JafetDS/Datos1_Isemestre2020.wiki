@@ -6,14 +6,7 @@ Actividad: charada
 Se implementa atravez de una clase que me da las características necesarias.
 
 #Estructuras de datos lineales: (clase encapsulada con funciones).
--Arreglos: No se pueden ampliar.(no existe un keywork)
-código: int [] a.
 
--Matriz: Arreglo de arreglos.
-código: int[][] a=new int[1][2].
-
-#Lista enlazada:
- Conjunto de elementos(objetos) que forman un grupo de nodos que no se encuentran secuencialmente en memoria.
 
 ## Característica:
 -Estructuras de datos dinámica (tamaño no definido).
@@ -23,6 +16,15 @@ código: int[][] a=new int[1][2].
 -El último nodo apunta a ”null”.
 
 -Si no hay un espacio de memoria al cual no estoy referenciando, el nodo es borrado (en Java).
+
+# Arreglos: No se pueden ampliar.(no existe un keywork)
+código: int [] a.
+
+-Matriz: Arreglo de arreglos.
+código: int[][] a=new int[1][2].
+
+#Lista enlazada:
+ Conjunto de elementos(objetos) que forman un grupo de nodos que no se encuentran secuencialmente en memoria.
 
 Reingreso:
 
